@@ -1220,10 +1220,15 @@ header {
 
     .hero h1 {
         font-size: 32px;
+        line-height: 1.2;
     }
 
     .hero p {
         font-size: 15px;
+        position: static;
+        margin-top:15px ;
+        line-height: 1.6;
+        display: block;
     }
 
 }
